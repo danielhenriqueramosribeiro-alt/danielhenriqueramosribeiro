@@ -35,7 +35,7 @@ Atualmente, estou imerso no ecossistema de desenvolvimento de software e intelig
 ---
 
 ## 💼 Minha Experiência
-Python,informatica, robotica. Essa bagagem me deu habilidades interpessoais e de resolução de problemas que hoje aplico diretamente na lógica de programação.
+Python,informatica, robotica.design Essa bagagem me deu habilidades interpessoais e de resolução de problemas que hoje aplico diretamente na lógica de programação.
 
 ---
 
